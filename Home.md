@@ -1,3 +1,5 @@
+![](https://i.postimg.cc/yYCvJqbz/api.png)
+
 Welcome to the AGK-GUI wiki!
 
 Current Roadmap for the Gui is to Finish the command set and debug<br>
